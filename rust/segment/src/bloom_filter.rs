@@ -289,7 +289,6 @@ impl<T: Hash + ?Sized> BloomFilter<T> {
             _phantom: PhantomData,
         })
     }
-
 }
 
 impl<T: Hash + ?Sized> Weighted for BloomFilter<T> {
